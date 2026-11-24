@@ -1,0 +1,14 @@
+# Training configuration
+training:
+  seed: 42
+  batch_size: 16
+  epochs: 15
+  learning_rate: 0.001
+  weight_decay: 0.00001
+  val_split_ratio: 0.2
+  test_split_ratio: 0.2
+  early_stopping_patience: 4
+  num_workers: 0
+  device: "cpu" # 'cuda' or 'cpu'
+  checkpoint_dir: "experiments/checkpoints"
+  log_dir: "experiments/logs"

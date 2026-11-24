@@ -1,0 +1,17 @@
+# Model configuration
+model:
+  type: "ConvAutoencoder" # ConvAutoencoder or StatisticalBaseline
+  input_channels: 3
+  frame_size: [128, 128]
+  latent_channels: [32, 64, 128, 256]
+  latent_dim: 128
+  loss_type: "mse" # mse or mae
+  checkpoint_path: "experiments/checkpoints/best_autoencoder.pt"
+  
+scoring:
+  baseline_type: "reconstruction_error" # reconstruction_error or frame_difference
+  threshold_method: "percentile" # percentile or z_score
+  percentile_value: 95.0
+  z_score_multiplier: 2.5
+  min_event_duration_sec: 1.0 # consecutive anomaly duration to form an event
+  max_merge_gap_sec: 1.0 # merge events closer than this gap
