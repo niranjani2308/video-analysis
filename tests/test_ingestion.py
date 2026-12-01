@@ -1,7 +1,7 @@
 """Unit tests for video ingestion and validation."""
 import os
 import pytest
-from src.ingestion.video_loader import (
+from backend.src.ingestion.video_loader import (
     VideoLoader,
     VideoMetadata,
     InvalidExtensionError,

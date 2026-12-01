@@ -1,15 +1,15 @@
 """Unit tests for inference, event grouping, and metrics."""
 import torch
-from src.inference.anomaly_scorer import AnomalyScorer
-from src.inference.event_detector import EventDetector
-from src.inference.predictor import VideoAnomalyPredictor
-from src.models.autoencoder import ConvAutoencoder
-from src.evaluation.metrics import compute_anomaly_metrics
+from backend.src.inference.anomaly_scorer import AnomalyScorer
+from backend.src.inference.event_detector import EventDetector
+from backend.src.inference.predictor import VideoAnomalyPredictor
+from backend.src.models.autoencoder import ConvAutoencoder
+from backend.src.evaluation.metrics import compute_anomaly_metrics
 
 
 def test_event_detector_grouping(temp_dir):
-    from src.inference.anomaly_scorer import FrameScore
-    from src.preprocessing.frame_extractor import ExtractedFrame
+    from backend.src.inference.anomaly_scorer import FrameScore
+    from backend.src.preprocessing.frame_extractor import ExtractedFrame
     import numpy as np
 
     detector = EventDetector(min_event_duration_sec=0.2, max_merge_gap_sec=0.5, evidence_dir=temp_dir)

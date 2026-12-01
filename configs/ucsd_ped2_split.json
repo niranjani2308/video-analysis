@@ -1,0 +1,143 @@
+{
+  "seed": 42,
+  "total_videos": 16,
+  "splits": {
+    "train": [
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train008.mp4",
+        "name": "ucsd_train008.mp4",
+        "sha256": "91f023120188d05539d920bcf067340b73e26ddfdc5df352fb05c0c07a6e4044"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train010.mp4",
+        "name": "ucsd_train010.mp4",
+        "sha256": "8248bd26dab5f589a95f34285b5df760b869f213516c3448ab06c447c2cf3d73"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train006.mp4",
+        "name": "ucsd_train006.mp4",
+        "sha256": "e576ef8bcdb46ef7dc83a0c87e0c294e28b4696d448b3fe45d0fff9ba5652efd"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train007.mp4",
+        "name": "ucsd_train007.mp4",
+        "sha256": "1871118d74330a113672b8797cc696e93519a4b7915cc1149d2d2ce12eb009eb"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train015.mp4",
+        "name": "ucsd_train015.mp4",
+        "sha256": "b066434ba74ba5554f2955aec1cab6f72d67daa96f12fbd601753edd6ed1d9c8"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train011.mp4",
+        "name": "ucsd_train011.mp4",
+        "sha256": "7041a5c8dd1b6f3af4d4a1f0ddfc2dc4fa4a3e4d2e09f3b8ae3a07e0264eaa75"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train013.mp4",
+        "name": "ucsd_train013.mp4",
+        "sha256": "a28adf272d1d9ed2e6df45c34d1bc7f6ef947f246571790d9cff6715c0eb4900"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train009.mp4",
+        "name": "ucsd_train009.mp4",
+        "sha256": "6cbb4737857092ba2feb37b4b086a92de26c4cfebb6ffecd9cb1edee16dcaa45"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train002.mp4",
+        "name": "ucsd_train002.mp4",
+        "sha256": "dd7b6496f64aa09877dae89149f90cb651c698fc8d29cdaffd20e136dbe13f50"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train003.mp4",
+        "name": "ucsd_train003.mp4",
+        "sha256": "3b356122fce0158410babb777188354b1d0cdc96e4624e994786ea3e5417aec5"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train014.mp4",
+        "name": "ucsd_train014.mp4",
+        "sha256": "a98acfee51db6ac4a3fb51efa7bf5a9536e99415a0042d8cb225be26a19564ef"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train016.mp4",
+        "name": "ucsd_train016.mp4",
+        "sha256": "73fc59a470b785c52bd880dd2ff8f8081770bb5ef61278e6951553c4cf118fa0"
+      }
+    ],
+    "val": [
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train005.mp4",
+        "name": "ucsd_train005.mp4",
+        "sha256": "9d87cab2ba498920038f1de06589b4e1307be2d237f3c2bfb1cfcafe12a26956"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train012.mp4",
+        "name": "ucsd_train012.mp4",
+        "sha256": "040a972ecab35e17cb2f4d73d1edf11f04edcb0b9a961e23aa9d03ebe5b9ebb0"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train001.mp4",
+        "name": "ucsd_train001.mp4",
+        "sha256": "2b6227b92b7db28e848efacf2f86ee2783a2c347d8173441bb9cecdeda70b706"
+      }
+    ],
+    "test": [
+      {
+        "path": "data/raw/ucsd_ped2/train/ucsd_train004.mp4",
+        "name": "ucsd_train004.mp4",
+        "sha256": "aac57b4f6bd8f72985372e46dcbdb28a03e1d1df9a9dfaae984ae4efdd4b70ef"
+      }
+    ],
+    "official_test": [
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test001.mp4",
+        "sha256": "42b5521636cf9c374e620ef942824390b3d4817f942745094a9801cf5bef1222"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test002.mp4",
+        "sha256": "5c3b5e6b63fd2405df68645272b05c5c3731e13467e0ac54eb4a48e8a741620d"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test003.mp4",
+        "sha256": "ac4a38a98dfd7005a345ea998b77f0cd9fd9d81f4bbb5fecd59e7644c86bee72"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test004.mp4",
+        "sha256": "15d550ec8d7fbf7b8c7f329754b6ecf1caa0a50325a17436bc884708be255055"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test005.mp4",
+        "sha256": "e1d522d2324f20895059cd52433252a2b411f8129351b58a7fcf8a1f993d8655"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test006.mp4",
+        "sha256": "6d4fcf9c77308ba4546b192c55281be969c5107aad06d3112b9695eeb6e6e287"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test007.mp4",
+        "sha256": "321fffffb0f540316655fd3ac12c46e6388c754b0e651a284b8ef8a1a230cf08"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test008.mp4",
+        "sha256": "2b1f1efb3853994d36290899a5c71367651b953aca16a7747e394471f7d14ccf"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test009.mp4",
+        "sha256": "81f48d208d13ae226ea32ceb7b6ad0ca531eea3cd75f3bd91f644759d4dd90c0"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test010.mp4",
+        "sha256": "dd1674e0307ddc2c4a0db9f1d853b121d1e15a0a78b2ef96cd9270b589d7184e"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test011.mp4",
+        "sha256": "cd3ed16ad6c8cbed85f809eef9d0ecaf659fa033d7f84e45563721d18df3f9a9"
+      },
+      {
+        "path": "data/raw/ucsd_ped2/test/ucsd_test012.mp4",
+        "sha256": "305891891c71b352d0b563ee7d2cc2b8e48a484a9d407f85db7eb48c4ecddf2d"
+      }
+    ]
+  },
+  "annotations_sha256": "ea1e976e801e051c76c75a7837d33b0735f06f8a84adcc658d777b1003a92e6b"
+}

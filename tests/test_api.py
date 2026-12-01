@@ -32,7 +32,7 @@ def test_upload_and_status_lifecycle(client, sample_normal_video):
 
 def test_event_review_endpoint(client):
     import uuid
-    from deployment.api.db import SessionLocal, VideoRecord, EventRecord
+    from backend.api.db import SessionLocal, VideoRecord, EventRecord
     db = SessionLocal()
     vid = f"v_review_{uuid.uuid4().hex[:8]}"
     eid = f"e_review_{uuid.uuid4().hex[:8]}"
