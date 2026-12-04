@@ -1,0 +1,9 @@
+{
+  "confirmation_frames": 2,
+  "validation_percentile": 95,
+  "thresholds": {
+    "motion_ped1": 0.018213321175426244,
+    "motion_ped2": 0.00960808219388127,
+    "motion_avenue": 0.017690332606434822
+  }
+}

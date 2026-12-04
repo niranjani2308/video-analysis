@@ -1,0 +1,9 @@
+﻿training:
+  seed: 42
+  batch_size: 16
+  epochs: 1
+  device: cpu
+  split_manifest: data/splits/cuhk_avenue_kaggle.json
+  checkpoint_dir: experiments/checkpoints/cuhk_avenue_kaggle
+  log_dir: experiments/logs/cuhk_avenue_kaggle
+  summary_path: experiments/results/cuhk_avenue_kaggle_training.json

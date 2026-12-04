@@ -1,0 +1,9 @@
+﻿training:
+  seed: 42
+  batch_size: 16
+  epochs: 4
+  device: cpu
+  split_manifest: data/splits/ucsd_two_scene.json
+  checkpoint_dir: experiments/checkpoints/ucsd_two_scene
+  log_dir: experiments/logs/ucsd_two_scene
+  summary_path: experiments/results/ucsd_two_scene_training.json
