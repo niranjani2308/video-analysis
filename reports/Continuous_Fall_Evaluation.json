@@ -1,0 +1,407 @@
+{
+  "checkpoint": "experiments/checkpoints/workplace_fall_baseline.pt",
+  "threshold": 0.5,
+  "sample_fps": 10,
+  "window_frames": 10,
+  "stride_frames": 2,
+  "minimum_consecutive_positive_windows": 2,
+  "matching": "One alert with positive temporal overlap per fall; additional alerts count as false alerts.",
+  "staged_test": {
+    "true_positives": 2,
+    "false_alerts": 0,
+    "missed_falls": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "office_note": "Unverified activity labels. Office alerts are candidates only.",
+  "videos": [
+    {
+      "video": "data/raw/workplace_public/imvia_fall/Home_01/video (1).avi",
+      "group": "annotated_staged_test",
+      "last_sample_sec": 10.916,
+      "scored_windows": 51,
+      "peak_score": 0.8845164179801941,
+      "alerts": [
+        {
+          "start_sec": 5.625,
+          "end_sec": 7.125,
+          "first_alert_sec": 6.708,
+          "peak_score": 0.8845164179801941
+        }
+      ],
+      "processing_seconds": 0.27,
+      "ground_truth": {
+        "start_sec": 5.76,
+        "end_sec": 6.56
+      },
+      "matched_falls": 1,
+      "false_alerts": 0,
+      "missed_falls": 0
+    },
+    {
+      "video": "data/raw/workplace_public/imvia_fall/Home_01/video (2).avi",
+      "group": "annotated_staged_test",
+      "last_sample_sec": 9.917,
+      "scored_windows": 46,
+      "peak_score": 0.9967821836471558,
+      "alerts": [
+        {
+          "start_sec": 4.417,
+          "end_sec": 6.125,
+          "first_alert_sec": 5.542,
+          "peak_score": 0.9967821836471558
+        }
+      ],
+      "processing_seconds": 0.37,
+      "ground_truth": {
+        "start_sec": 4.8,
+        "end_sec": 5.48
+      },
+      "matched_falls": 1,
+      "false_alerts": 0,
+      "missed_falls": 0
+    },
+    {
+      "video": "data/raw/workplace_samples/video_sample1/vidssave.com 4K Camera Video --  office 144P.mp4",
+      "group": "office_exploratory",
+      "last_sample_sec": 30.92,
+      "scored_windows": 151,
+      "peak_score": 1.0,
+      "alerts": [
+        {
+          "start_sec": 0.0,
+          "end_sec": 2.32,
+          "first_alert_sec": 1.12,
+          "peak_score": 0.9999991655349731,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 0.0,
+              "end_sec": 10.0,
+              "activity": "seated_office_activity",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 2.2,
+          "end_sec": 3.92,
+          "first_alert_sec": 3.32,
+          "peak_score": 0.9998290538787842,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 0.0,
+              "end_sec": 10.0,
+              "activity": "seated_office_activity",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 4.2,
+          "end_sec": 5.32,
+          "first_alert_sec": 5.32,
+          "peak_score": 0.9602177143096924,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 0.0,
+              "end_sec": 10.0,
+              "activity": "seated_office_activity",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 5.2,
+          "end_sec": 6.72,
+          "first_alert_sec": 6.32,
+          "peak_score": 0.9995367527008057,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 0.0,
+              "end_sec": 10.0,
+              "activity": "seated_office_activity",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 7.0,
+          "end_sec": 8.12,
+          "first_alert_sec": 8.12,
+          "peak_score": 0.6514859199523926,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 0.0,
+              "end_sec": 10.0,
+              "activity": "seated_office_activity",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 8.4,
+          "end_sec": 10.92,
+          "first_alert_sec": 9.52,
+          "peak_score": 1.0,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 0.0,
+              "end_sec": 10.0,
+              "activity": "seated_office_activity",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 11.2,
+          "end_sec": 13.72,
+          "first_alert_sec": 12.32,
+          "peak_score": 0.9993330836296082,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 14.2,
+          "end_sec": 16.92,
+          "first_alert_sec": 15.32,
+          "peak_score": 0.9999986886978149,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 16.4,
+          "end_sec": 18.12,
+          "first_alert_sec": 17.52,
+          "peak_score": 0.9430575370788574,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 17.8,
+          "end_sec": 19.52,
+          "first_alert_sec": 18.92,
+          "peak_score": 0.9917020201683044,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 19.6,
+          "end_sec": 21.12,
+          "first_alert_sec": 20.72,
+          "peak_score": 0.9999430179595947,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 20.6,
+          "end_sec": 21.72,
+          "first_alert_sec": 21.72,
+          "peak_score": 0.6430436372756958,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 21.6,
+          "end_sec": 24.12,
+          "first_alert_sec": 22.72,
+          "peak_score": 0.9998468160629272,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 24.2,
+          "end_sec": 25.32,
+          "first_alert_sec": 25.32,
+          "peak_score": 0.9981404542922974,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 24.8,
+          "end_sec": 27.12,
+          "first_alert_sec": 25.92,
+          "peak_score": 0.999994158744812,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 27.2,
+          "end_sec": 29.52,
+          "first_alert_sec": 28.32,
+          "peak_score": 0.9999890327453613,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 29.4,
+          "end_sec": 30.72,
+          "first_alert_sec": 30.52,
+          "peak_score": 0.6666141152381897,
+          "provisional_activity_overlaps": []
+        }
+      ],
+      "processing_seconds": 0.901
+    },
+    {
+      "video": "data/raw/workplace_samples/video_sample1/vidssave.com Security camera view of people working at office 480p.mp4",
+      "group": "office_exploratory",
+      "last_sample_sec": 59.12,
+      "scored_windows": 292,
+      "peak_score": 1.0,
+      "alerts": [
+        {
+          "start_sec": 0.2,
+          "end_sec": 2.52,
+          "first_alert_sec": 1.32,
+          "peak_score": 0.9999979734420776,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 2.4,
+          "end_sec": 4.72,
+          "first_alert_sec": 3.52,
+          "peak_score": 0.8244598507881165,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 3.0,
+              "end_sec": 6.8,
+              "activity": "walking",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 5.6,
+          "end_sec": 8.52,
+          "first_alert_sec": 6.72,
+          "peak_score": 0.9948429465293884,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 3.0,
+              "end_sec": 6.8,
+              "activity": "walking",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 8.4,
+          "end_sec": 11.12,
+          "first_alert_sec": 9.52,
+          "peak_score": 1.0,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 10.6,
+          "end_sec": 12.52,
+          "first_alert_sec": 11.72,
+          "peak_score": 1.0,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 12.4,
+          "end_sec": 15.52,
+          "first_alert_sec": 13.52,
+          "peak_score": 1.0,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 15.8,
+          "end_sec": 27.12,
+          "first_alert_sec": 16.92,
+          "peak_score": 1.0,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 29.8,
+          "end_sec": 31.52,
+          "first_alert_sec": 30.92,
+          "peak_score": 0.9696528315544128,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 28.8,
+              "end_sec": 31.8,
+              "activity": "walking",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 31.2,
+          "end_sec": 32.32,
+          "first_alert_sec": 32.32,
+          "peak_score": 0.6553763151168823,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 28.8,
+              "end_sec": 31.8,
+              "activity": "walking",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 34.6,
+          "end_sec": 36.72,
+          "first_alert_sec": 35.72,
+          "peak_score": 0.9935824275016785,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 36.4,
+          "end_sec": 37.72,
+          "first_alert_sec": 37.52,
+          "peak_score": 0.6214494705200195,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 39.0,
+          "end_sec": 40.52,
+          "first_alert_sec": 40.12,
+          "peak_score": 0.9822520017623901,
+          "provisional_activity_overlaps": []
+        },
+        {
+          "start_sec": 43.4,
+          "end_sec": 44.92,
+          "first_alert_sec": 44.52,
+          "peak_score": 0.9336700439453125,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 41.6,
+              "end_sec": 44.4,
+              "activity": "bending_or_sitting",
+              "status": "pending"
+            },
+            {
+              "start_sec": 44.6,
+              "end_sec": 47.8,
+              "activity": "sitting",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 44.8,
+          "end_sec": 45.92,
+          "first_alert_sec": 45.92,
+          "peak_score": 0.7979497313499451,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 44.6,
+              "end_sec": 47.8,
+              "activity": "sitting",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "start_sec": 55.6,
+          "end_sec": 58.52,
+          "first_alert_sec": 56.72,
+          "peak_score": 0.9865568280220032,
+          "provisional_activity_overlaps": [
+            {
+              "start_sec": 55.4,
+              "end_sec": 57.8,
+              "activity": "walking",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "processing_seconds": 6.865
+    }
+  ]
+}

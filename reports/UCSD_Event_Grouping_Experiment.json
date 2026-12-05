@@ -1,0 +1,2084 @@
+{
+  "dataset": "ucsd_ped1_ped2",
+  "model": {
+    "path": "experiments/checkpoints/ucsd_two_scene/best_autoencoder.pt",
+    "sha256": "15e3abf91726b14a95b49b78a091dfc8967bffb14edf690bfe1ea1f9ad0cdf64"
+  },
+  "split_sha256": "5edd25a833b941b1135c7b97ca59415866fdb2cffca2eec56da3012093bb7d64",
+  "thresholds": {
+    "ped1": 0.00652465,
+    "ped2": 0.0028050999999999996
+  },
+  "scenes": {
+    "ped1": {
+      "clips": 36,
+      "labeled_events": 40,
+      "duration_sec": 720.0,
+      "variants": {
+        "current": {
+          "candidates": 5,
+          "matched": 4,
+          "outside_label": 0,
+          "extra_overlaps": 1,
+          "normal_samples_in_alerts": 0,
+          "missed_events": 36,
+          "false_alerts": 1,
+          "false_alerts_per_hour": 5.0
+        },
+        "full_0_4s_minimum": {
+          "candidates": 4,
+          "matched": 3,
+          "outside_label": 0,
+          "extra_overlaps": 1,
+          "normal_samples_in_alerts": 0,
+          "missed_events": 37,
+          "false_alerts": 1,
+          "false_alerts_per_hour": 5.0
+        },
+        "merge_at_1_4s": {
+          "candidates": 4,
+          "matched": 4,
+          "outside_label": 0,
+          "extra_overlaps": 0,
+          "normal_samples_in_alerts": 0,
+          "missed_events": 36,
+          "false_alerts": 0,
+          "false_alerts_per_hour": 0.0
+        },
+        "both": {
+          "candidates": 3,
+          "matched": 3,
+          "outside_label": 0,
+          "extra_overlaps": 0,
+          "normal_samples_in_alerts": 0,
+          "missed_events": 37,
+          "false_alerts": 0,
+          "false_alerts_per_hour": 0.0
+        }
+      },
+      "by_clip": {
+        "ucsd_ped1_test001.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test002.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test003.mp4": {
+          "current": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                10.6,
+                19.8
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                10.6,
+                19.8
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                10.6,
+                19.8
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                10.6,
+                19.8
+              ]
+            ]
+          }
+        },
+        "ucsd_ped1_test004.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test005.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test006.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test007.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test008.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test009.mp4": {
+          "current": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                1.6,
+                1.8
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                1.6,
+                1.8
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test010.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test011.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test012.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test013.mp4": {
+          "current": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                2.2,
+                3.2
+              ],
+              [
+                4.6,
+                5.2
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                2.2,
+                3.2
+              ],
+              [
+                4.6,
+                5.2
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                1.4,
+                5.2
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                1.4,
+                5.2
+              ]
+            ]
+          }
+        },
+        "ucsd_ped1_test014.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test015.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test016.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test017.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test018.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test019.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test020.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test021.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test022.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test023.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test024.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test025.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test026.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test027.mp4": {
+          "current": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                9.8,
+                10.4
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                9.8,
+                10.4
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                9.8,
+                10.4
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                9.8,
+                10.4
+              ]
+            ]
+          }
+        },
+        "ucsd_ped1_test028.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test029.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test030.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test031.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test032.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test033.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test034.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test035.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_ped1_test036.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        }
+      }
+    },
+    "ped2": {
+      "clips": 12,
+      "labeled_events": 12,
+      "duration_sec": 201.0,
+      "variants": {
+        "current": {
+          "candidates": 18,
+          "matched": 7,
+          "outside_label": 3,
+          "extra_overlaps": 8,
+          "normal_samples_in_alerts": 55,
+          "missed_events": 5,
+          "false_alerts": 11,
+          "false_alerts_per_hour": 197.01
+        },
+        "full_0_4s_minimum": {
+          "candidates": 16,
+          "matched": 7,
+          "outside_label": 3,
+          "extra_overlaps": 6,
+          "normal_samples_in_alerts": 55,
+          "missed_events": 5,
+          "false_alerts": 9,
+          "false_alerts_per_hour": 161.19
+        },
+        "merge_at_1_4s": {
+          "candidates": 10,
+          "matched": 7,
+          "outside_label": 1,
+          "extra_overlaps": 2,
+          "normal_samples_in_alerts": 67,
+          "missed_events": 5,
+          "false_alerts": 3,
+          "false_alerts_per_hour": 53.73
+        },
+        "both": {
+          "candidates": 10,
+          "matched": 7,
+          "outside_label": 1,
+          "extra_overlaps": 2,
+          "normal_samples_in_alerts": 67,
+          "missed_events": 5,
+          "false_alerts": 3,
+          "false_alerts_per_hour": 53.73
+        }
+      },
+      "by_clip": {
+        "ucsd_test001.mp4": {
+          "current": {
+            "candidates": 4,
+            "matched": 1,
+            "outside_label": 1,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 24,
+            "intervals": [
+              [
+                0.0,
+                2.4
+              ],
+              [
+                3.8,
+                6.0
+              ],
+              [
+                7.4,
+                12.0
+              ],
+              [
+                13.4,
+                17.8
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 4,
+            "matched": 1,
+            "outside_label": 1,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 24,
+            "intervals": [
+              [
+                0.0,
+                2.4
+              ],
+              [
+                3.8,
+                6.0
+              ],
+              [
+                7.4,
+                12.0
+              ],
+              [
+                13.4,
+                17.8
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 30,
+            "intervals": [
+              [
+                0.0,
+                17.8
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 30,
+            "intervals": [
+              [
+                0.0,
+                17.8
+              ]
+            ]
+          }
+        },
+        "ucsd_test002.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_test003.mp4": {
+          "current": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                3.4,
+                11.6
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                3.4,
+                11.6
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                3.4,
+                11.6
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                3.4,
+                11.6
+              ]
+            ]
+          }
+        },
+        "ucsd_test004.mp4": {
+          "current": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                5.6,
+                11.6
+              ],
+              [
+                12.4,
+                17.8
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                5.6,
+                11.6
+              ],
+              [
+                12.4,
+                17.8
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                5.6,
+                17.8
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                5.6,
+                17.8
+              ]
+            ]
+          }
+        },
+        "ucsd_test005.mp4": {
+          "current": {
+            "candidates": 3,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 10,
+            "intervals": [
+              [
+                0.6,
+                3.0
+              ],
+              [
+                4.6,
+                4.8
+              ],
+              [
+                5.8,
+                14.8
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 10,
+            "intervals": [
+              [
+                0.6,
+                3.0
+              ],
+              [
+                5.8,
+                14.8
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 10,
+            "intervals": [
+              [
+                0.6,
+                3.0
+              ],
+              [
+                4.6,
+                14.8
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 10,
+            "intervals": [
+              [
+                0.6,
+                3.0
+              ],
+              [
+                4.6,
+                14.8
+              ]
+            ]
+          }
+        },
+        "ucsd_test006.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_test007.mp4": {
+          "current": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                11.0,
+                11.6
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                11.0,
+                11.6
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                11.0,
+                11.6
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                11.0,
+                11.6
+              ]
+            ]
+          }
+        },
+        "ucsd_test008.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_test009.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_test010.mp4": {
+          "current": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "full_0_4s_minimum": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "merge_at_1_4s": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "both": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          }
+        },
+        "ucsd_test011.mp4": {
+          "current": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.0,
+                6.8
+              ],
+              [
+                9.8,
+                17.8
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.0,
+                6.8
+              ],
+              [
+                9.8,
+                17.8
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.0,
+                6.8
+              ],
+              [
+                8.4,
+                17.8
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.0,
+                6.8
+              ],
+              [
+                8.4,
+                17.8
+              ]
+            ]
+          }
+        },
+        "ucsd_test012.mp4": {
+          "current": {
+            "candidates": 5,
+            "matched": 1,
+            "outside_label": 2,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 21,
+            "intervals": [
+              [
+                0.0,
+                2.0
+              ],
+              [
+                3.4,
+                5.2
+              ],
+              [
+                9.0,
+                12.2
+              ],
+              [
+                13.2,
+                16.6
+              ],
+              [
+                17.6,
+                17.8
+              ]
+            ]
+          },
+          "full_0_4s_minimum": {
+            "candidates": 4,
+            "matched": 1,
+            "outside_label": 2,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 21,
+            "intervals": [
+              [
+                0.0,
+                2.0
+              ],
+              [
+                3.4,
+                5.2
+              ],
+              [
+                9.0,
+                12.2
+              ],
+              [
+                13.2,
+                16.6
+              ]
+            ]
+          },
+          "merge_at_1_4s": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 27,
+            "intervals": [
+              [
+                0.0,
+                5.2
+              ],
+              [
+                9.0,
+                17.8
+              ]
+            ]
+          },
+          "both": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 27,
+            "intervals": [
+              [
+                0.0,
+                5.2
+              ],
+              [
+                9.0,
+                17.8
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  "settings": {
+    "current": {
+      "max_merge_gap_sec": 0.8,
+      "minimum_span_applied_to_all_events": false
+    },
+    "full_0_4s_minimum": {
+      "max_merge_gap_sec": 0.8,
+      "minimum_span_applied_to_all_events": true
+    },
+    "merge_at_1_4s": {
+      "max_merge_gap_sec": 1.4,
+      "minimum_span_applied_to_all_events": false
+    },
+    "both": {
+      "max_merge_gap_sec": 1.4,
+      "minimum_span_applied_to_all_events": true
+    }
+  }
+}

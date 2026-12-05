@@ -2,6 +2,8 @@
 import os
 import uuid
 import shutil
+import json
+import subprocess
 from contextlib import asynccontextmanager
 from typing import List
 from pathlib import Path
@@ -26,8 +28,10 @@ from backend.src.api.schemas import (
 from backend.src.engine.ingestion.video_loader import VideoLoader, IngestionError
 from backend.src.api.analysis import (
     DEFAULT_CHECKPOINT, MOTION_CONFIG, load_motion_settings, load_video_result, recover_interrupted_analyses, run_analysis,
+    load_activity_observations,
 )
 from backend.src.engine.utils.logger import get_logger
+from backend.src.api.event_media import evidence_media, playback_media
 
 logger = get_logger("api_main")
 
@@ -71,9 +75,13 @@ def model_checkpoints():
     }
 
 
-def run_video_analysis(video_id: str, checkpoint_path: str, motion_profile: str | None = None):
+def run_video_analysis(video_id: str, checkpoint_path: str, motion_profile: str | None = None,
+                       threshold: float | None = None):
     try:
-        run_analysis(video_id, checkpoint_path, motion_profile=motion_profile)
+        if threshold is None:
+            run_analysis(video_id, checkpoint_path, motion_profile=motion_profile)
+        else:
+            run_analysis(video_id, checkpoint_path, motion_profile=motion_profile, threshold=threshold)
     except Exception:
         logger.exception("Analysis failed for video %s", video_id)
 
@@ -115,6 +123,38 @@ def event_evidence(event_id: str, db: Session = Depends(get_db)):
     if event is None or not Path(event.evidence_frame_path).is_file():
         raise HTTPException(status_code=404, detail="Evidence image is unavailable.")
     return FileResponse(event.evidence_frame_path, media_type="image/jpeg")
+
+
+@app.get("/videos/{video_id}/playback")
+def compatible_video(video_id: str, db: Session = Depends(get_db)):
+    video = db.get(VideoRecord, video_id)
+    if video is None:
+        raise HTTPException(status_code=404, detail="Video file is unavailable.")
+    try:
+        return FileResponse(playback_media(video), media_type="video/mp4")
+    except FileNotFoundError as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    except (RuntimeError, OSError, subprocess.SubprocessError) as error:
+        logger.warning("Could not prepare playback for %s: %s", video_id, error)
+        raise HTTPException(status_code=503, detail="Browser-compatible playback is unavailable.") from error
+
+
+@app.get("/events/{event_id}/media/{kind}")
+def original_event_media(event_id: str, kind: str, download: bool = False, db: Session = Depends(get_db)):
+    event = db.get(EventRecord, event_id)
+    if event is None or kind not in ("frame", "clip"):
+        raise HTTPException(status_code=404, detail="Event evidence is unavailable.")
+    try:
+        path = evidence_media(event, clip=kind == "clip")
+    except FileNotFoundError as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    except ValueError as error:
+        raise HTTPException(status_code=422, detail=str(error)) from error
+    except (RuntimeError, OSError, subprocess.SubprocessError) as error:
+        logger.warning("Could not extract evidence for %s: %s", event_id, error)
+        raise HTTPException(status_code=503, detail="Could not extract evidence from this recording.") from error
+    return FileResponse(path, media_type="video/mp4" if kind == "clip" else "image/jpeg",
+                        filename=path.name if download else None)
 
 
 @app.post("/videos", response_model=VideoUploadResponse, status_code=status.HTTP_201_CREATED)
@@ -176,7 +216,9 @@ def analyze_video(
     if not video:
         raise HTTPException(status_code=404, detail=f"Video '{video_id}' not found.")
 
-    model_name = payload.model if payload else "spatial"
+    model_name = payload.model if payload else next(
+        (key for key, path in model_checkpoints().items() if Path(path).is_file()), "spatial"
+    )
     motion_profile = model_name if model_name in load_motion_settings()["thresholds"] else None
     checkpoint_path = str(MOTION_CONFIG) if motion_profile else model_checkpoints().get(model_name)
     if not checkpoint_path or not os.path.isfile(checkpoint_path):
@@ -194,8 +236,58 @@ def analyze_video(
     if not claimed.rowcount:
         return {"message": "Analysis is already in progress.", "status": "processing"}
 
-    background_tasks.add_task(run_video_analysis, video_id, checkpoint_path, motion_profile)
+    if payload is not None and payload.threshold is not None:
+        background_tasks.add_task(run_video_analysis, video_id, checkpoint_path, motion_profile, payload.threshold)
+    else:
+        background_tasks.add_task(run_video_analysis, video_id, checkpoint_path, motion_profile)
     return {"message": "Analysis initiated in background.", "video_id": video_id, "status": "processing"}
+
+
+@app.post("/videos/{video_id}/runs", status_code=202)
+def reanalyze_video(video_id: str, background_tasks: BackgroundTasks,
+                    payload: AnalysisRequest | None = None, db: Session = Depends(get_db)):
+    original = db.get(VideoRecord, video_id)
+    if original is None or not Path(original.file_path).is_file():
+        raise HTTPException(status_code=404, detail="The original video is unavailable.")
+    record = VideoRecord(id=f"vid_{uuid.uuid4().hex}", file_name=original.file_name,
+                         file_path=original.file_path, duration_sec=original.duration_sec,
+                         fps=original.fps, status="uploaded")
+    db.add(record)
+    db.flush()
+    result = analyze_video(record.id, background_tasks, payload, db)
+    return result
+
+
+@app.get("/evaluation/reports")
+def evaluation_reports():
+    return sorted(path.name for path in Path("experiments/results").glob("*.json"))
+
+
+@app.get("/evaluation/reports/{name}")
+def evaluation_report(name: str):
+    path = next((path for path in Path("experiments/results").glob("*.json") if path.name == name), None)
+    if path is None:
+        raise HTTPException(status_code=404, detail="Report unavailable.")
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def sample_files():
+    folders = ("benchmark_test", "ucsd_ped1/test", "ucsd_ped2/test")
+    return {f"{folder.replace('/', '-')}-{path.name}": path
+            for folder in folders for path in Path("data/raw", folder).glob("*.mp4")}
+
+
+@app.get("/evaluation/samples")
+def evaluation_samples():
+    return list(sample_files())
+
+
+@app.get("/evaluation/samples/{name}")
+def evaluation_sample(name: str):
+    path = sample_files().get(name)
+    if path is None:
+        raise HTTPException(status_code=404, detail="Sample unavailable.")
+    return FileResponse(path, media_type="video/mp4")
 
 
 @app.get("/videos/{video_id}/status", response_model=VideoStatusResponse)
@@ -235,6 +327,7 @@ def get_video_result(video_id: str, db: Session = Depends(get_db)):
         threshold_used=video.threshold_used,
         timeline=video.analysis.timeline,
         events=sorted(video.events, key=lambda event: event.start_sec),
+        activity_observations=load_activity_observations(video.file_path),
     )
 
 
@@ -275,3 +368,8 @@ def review_event(
     db.refresh(event)
     logger.info("Event %s marked as '%s'", event_id, event.review_status)
     return event
+
+
+workspace_dist = Path("frontend/web/dist")
+if (workspace_dist / "index.html").is_file():
+    app.mount("/workspace", StaticFiles(directory=workspace_dist, html=True), name="workspace")

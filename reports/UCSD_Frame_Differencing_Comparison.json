@@ -1,0 +1,668 @@
+{
+  "dataset": "ucsd_ped1_ped2",
+  "split_sha256": "5edd25a833b941b1135c7b97ca59415866fdb2cffca2eec56da3012093bb7d64",
+  "autoencoder_checkpoint": {
+    "path": "experiments/checkpoints/ucsd_two_scene/best_autoencoder.pt",
+    "sha256": "15e3abf91726b14a95b49b78a091dfc8967bffb14edf690bfe1ea1f9ad0cdf64"
+  },
+  "threshold_percentile": 95,
+  "preprocessing": {
+    "target_fps": 5,
+    "frame_size": [
+      128,
+      128
+    ]
+  },
+  "grouping": {
+    "min_event_duration_sec": 0.4,
+    "max_merge_gap_sec": 0.8
+  },
+  "matching": "one-to-one inclusive overlap within each clip",
+  "review_burden": "Count of normal-labeled sampled frames inside any candidate interval, including merged gaps",
+  "scenes": {
+    "ped1": {
+      "clips": 36,
+      "validation_clips": 7,
+      "labeled_events": 40,
+      "duration_sec": 720.0,
+      "frame_differencing": {
+        "threshold": 0.018213321175426244,
+        "events": {
+          "candidates": 15,
+          "matched": 10,
+          "outside_label": 2,
+          "extra_overlaps": 3,
+          "normal_samples_in_alerts": 10,
+          "false_alerts": 5,
+          "false_alerts_per_hour": 25.0
+        },
+        "frames": {
+          "roc_auc": 0.7001,
+          "pr_auc": 0.7435,
+          "precision": 0.9016,
+          "recall": 0.0861,
+          "f1_score": 0.1571,
+          "threshold": 0.018213,
+          "total_evaluated_frames": 3600,
+          "ground_truth_positives": 2022,
+          "ground_truth_negatives": 1578,
+          "false_positives": 19,
+          "false_alarms_per_hour": 95.0
+        },
+        "by_clip": {
+          "ucsd_ped1_test001.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test002.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test003.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                12.0,
+                19.8
+              ]
+            ]
+          },
+          "ucsd_ped1_test004.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test005.mp4": {
+            "candidates": 3,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 4,
+            "intervals": [
+              [
+                13.2,
+                14.6
+              ],
+              [
+                15.6,
+                16.8
+              ],
+              [
+                18.0,
+                19.8
+              ]
+            ]
+          },
+          "ucsd_ped1_test006.mp4": {
+            "candidates": 3,
+            "matched": 2,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.2,
+                1.2
+              ],
+              [
+                4.4,
+                4.8
+              ],
+              [
+                18.0,
+                19.8
+              ]
+            ]
+          },
+          "ucsd_ped1_test007.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.4,
+                2.4
+              ]
+            ]
+          },
+          "ucsd_ped1_test008.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test009.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.2,
+                3.6
+              ]
+            ]
+          },
+          "ucsd_ped1_test010.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                6.4,
+                6.6
+              ]
+            ]
+          },
+          "ucsd_ped1_test011.mp4": {
+            "candidates": 1,
+            "matched": 0,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 4,
+            "intervals": [
+              [
+                19.2,
+                19.8
+              ]
+            ]
+          },
+          "ucsd_ped1_test012.mp4": {
+            "candidates": 1,
+            "matched": 0,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 2,
+            "intervals": [
+              [
+                10.6,
+                10.8
+              ]
+            ]
+          },
+          "ucsd_ped1_test013.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test014.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                13.0,
+                14.4
+              ]
+            ]
+          },
+          "ucsd_ped1_test015.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test016.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test017.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test018.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test019.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test020.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test021.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test022.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test023.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test024.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test025.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test026.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test027.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                8.4,
+                11.2
+              ]
+            ]
+          },
+          "ucsd_ped1_test028.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test029.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test030.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test031.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test032.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test033.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test034.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test035.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_ped1_test036.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                9.4,
+                10.0
+              ]
+            ]
+          }
+        }
+      },
+      "autoencoder": {
+        "threshold": 0.00652465,
+        "events": {
+          "candidates": 5,
+          "matched": 4,
+          "outside_label": 0,
+          "extra_overlaps": 1,
+          "normal_samples_in_alerts": 0,
+          "missed_events": 36,
+          "false_alerts": 1,
+          "false_alerts_per_hour": 5.0
+        },
+        "frames": {
+          "roc_auc": 0.6511,
+          "pr_auc": 0.7037,
+          "precision": 0.9851,
+          "recall": 0.0326,
+          "f1_score": 0.0632,
+          "threshold": 0.006525,
+          "total_evaluated_frames": 3600,
+          "ground_truth_positives": 2022,
+          "ground_truth_negatives": 1578,
+          "false_positives": 1,
+          "false_alarms_per_hour": 5.0,
+          "matched_events": 4,
+          "event_recall": 0.1,
+          "false_events": 1,
+          "false_events_per_hour": 5.0
+        }
+      }
+    },
+    "ped2": {
+      "clips": 12,
+      "validation_clips": 3,
+      "labeled_events": 12,
+      "duration_sec": 201.0,
+      "frame_differencing": {
+        "threshold": 0.00960808219388127,
+        "events": {
+          "candidates": 14,
+          "matched": 7,
+          "outside_label": 4,
+          "extra_overlaps": 3,
+          "normal_samples_in_alerts": 20,
+          "false_alerts": 7,
+          "false_alerts_per_hour": 125.37
+        },
+        "frames": {
+          "roc_auc": 0.6793,
+          "pr_auc": 0.8999,
+          "precision": 0.9375,
+          "recall": 0.3636,
+          "f1_score": 0.524,
+          "threshold": 0.009608,
+          "total_evaluated_frames": 1005,
+          "ground_truth_positives": 825,
+          "ground_truth_negatives": 180,
+          "false_positives": 20,
+          "false_alarms_per_hour": 358.21
+        },
+        "by_clip": {
+          "ucsd_test001.mp4": {
+            "candidates": 3,
+            "matched": 1,
+            "outside_label": 1,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 6,
+            "intervals": [
+              [
+                0.2,
+                1.2
+              ],
+              [
+                14.4,
+                14.6
+              ],
+              [
+                15.6,
+                17.8
+              ]
+            ]
+          },
+          "ucsd_test002.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_test003.mp4": {
+            "candidates": 3,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                4.6,
+                7.2
+              ],
+              [
+                8.2,
+                8.4
+              ],
+              [
+                9.6,
+                12.0
+              ]
+            ]
+          },
+          "ucsd_test004.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                13.2,
+                16.8
+              ]
+            ]
+          },
+          "ucsd_test005.mp4": {
+            "candidates": 2,
+            "matched": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 5,
+            "intervals": [
+              [
+                0.2,
+                13.2
+              ],
+              [
+                14.4,
+                14.8
+              ]
+            ]
+          },
+          "ucsd_test006.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_test007.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_test008.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                12.0,
+                12.2
+              ]
+            ]
+          },
+          "ucsd_test009.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_test010.mp4": {
+            "candidates": 0,
+            "matched": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": []
+          },
+          "ucsd_test011.mp4": {
+            "candidates": 1,
+            "matched": 1,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0,
+            "intervals": [
+              [
+                0.2,
+                17.8
+              ]
+            ]
+          },
+          "ucsd_test012.mp4": {
+            "candidates": 3,
+            "matched": 1,
+            "outside_label": 2,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 9,
+            "intervals": [
+              [
+                0.2,
+                1.2
+              ],
+              [
+                2.4,
+                2.8
+              ],
+              [
+                9.6,
+                16.8
+              ]
+            ]
+          }
+        }
+      },
+      "autoencoder": {
+        "threshold": 0.0028050999999999996,
+        "events": {
+          "candidates": 18,
+          "matched": 7,
+          "outside_label": 3,
+          "extra_overlaps": 8,
+          "normal_samples_in_alerts": 55,
+          "missed_events": 5,
+          "false_alerts": 11,
+          "false_alerts_per_hour": 197.01
+        },
+        "frames": {
+          "roc_auc": 0.6433,
+          "pr_auc": 0.8843,
+          "precision": 0.8485,
+          "recall": 0.3733,
+          "f1_score": 0.5185,
+          "threshold": 0.002805,
+          "total_evaluated_frames": 1005,
+          "ground_truth_positives": 825,
+          "ground_truth_negatives": 180,
+          "false_positives": 55,
+          "false_alarms_per_hour": 985.07,
+          "matched_events": 7,
+          "event_recall": 0.5833,
+          "false_events": 11,
+          "false_events_per_hour": 197.01
+        }
+      }
+    }
+  }
+}

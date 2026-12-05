@@ -1,9 +1,9 @@
 """Unit tests for dataset split disjointness and dataloading."""
 import os
 import pytest
-from backend.src.datasets.dataset_split import VideoSplitter
-from backend.src.datasets.dataset_loader import VideoFrameDataset, create_dataloader
-from backend.src.datasets.synthetic_generator import create_synthetic_video
+from backend.src.engine.datasets.dataset_split import VideoSplitter
+from backend.src.engine.datasets.dataset_loader import VideoFrameDataset, create_dataloader
+from backend.src.engine.datasets.synthetic_generator import create_synthetic_video
 
 
 def test_video_splitter_disjointness(temp_dir):

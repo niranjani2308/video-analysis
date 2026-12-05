@@ -1,8 +1,8 @@
 """Unit tests for frame extraction and preprocessing."""
 import torch
 import numpy as np
-from backend.src.preprocessing.frame_extractor import FrameExtractor
-from backend.src.preprocessing.video_preprocessor import VideoPreprocessor
+from backend.src.engine.preprocessing.frame_extractor import FrameExtractor
+from backend.src.engine.preprocessing.video_preprocessor import VideoPreprocessor
 
 
 def test_frame_extractor_sampling(sample_normal_video):

@@ -5,11 +5,11 @@ import tempfile
 import pytest
 from fastapi.testclient import TestClient
 
-from backend.api.main import app
-from backend.api.db import init_db
-from backend.src.datasets.synthetic_generator import create_synthetic_video
-from backend.src.models.autoencoder import ConvAutoencoder, save_checkpoint
-from backend.src.utils.reproducibility import set_seed
+from backend.src.api.main import app
+from backend.src.api.db import init_db
+from backend.src.engine.datasets.synthetic_generator import create_synthetic_video
+from backend.src.engine.models.autoencoder import ConvAutoencoder, save_checkpoint
+from backend.src.engine.utils.reproducibility import set_seed
 
 # Initialize clean database tables
 init_db()

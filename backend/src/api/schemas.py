@@ -58,6 +58,12 @@ class HealthResponse(BaseModel):
     version: str
 
 
+class ActivityObservation(BaseModel):
+    times_sec: list[float]
+    activity: str
+    description: str
+
+
 class VideoAnalysisResponse(BaseModel):
     video_id: str
     model_type: str
@@ -65,11 +71,13 @@ class VideoAnalysisResponse(BaseModel):
     threshold_used: float
     timeline: list[dict]
     events: list[EventResponse]
+    activity_observations: list[ActivityObservation]
 
 
 
 class AnalysisRequest(BaseModel):
     model: Literal["spatial", "temporal", "spatial_two_scene", "motion_ped1", "motion_ped2", "motion_avenue"] = "spatial"
+    threshold: float | None = Field(default=None, gt=0, allow_inf_nan=False)
 
 
 class VideoSummary(BaseModel):
@@ -78,3 +86,5 @@ class VideoSummary(BaseModel):
     id: str
     file_name: str
     status: str
+    duration_sec: float
+    created_at: datetime

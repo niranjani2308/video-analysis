@@ -1,0 +1,11 @@
+{
+  "56e926aabeb9c20d9b7c1933a8bd959789d53392d45b2144c416ac15056a8134": {
+    "file_size": 5117263,
+    "observations": [
+      {"times_sec": [0], "activity": "Black opening frame", "description": "The opening frame is black."},
+      {"times_sec": [7, 14, 21, 42, 56, 63], "activity": "Pedestrians walking", "description": "People walk through the outdoor sidewalk and storefront area. Some carry umbrellas."},
+      {"times_sec": [28, 35, 49, 63], "activity": "Vehicle movement and stopping", "description": "Different cars appear near the curb and roadway across the reviewed frames."},
+      {"times_sec": [70, 76], "activity": "Closing title card", "description": "The street footage is replaced by a promotional title card."}
+    ]
+  }
+}

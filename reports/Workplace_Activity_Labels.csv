@@ -1,0 +1,38 @@
+﻿dataset,video,start_sec,end_sec,activity,classification,label_source,review_status,use,evidence
+UR Fall,data/raw/workplace_public/ur_fall/fall-01-cam0.mp4,,,staged_fall,abnormal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/fall-02-cam0.mp4,,,staged_fall,abnormal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/fall-03-cam0.mp4,,,staged_fall,abnormal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/adl-01-cam0.mp4,,,daily_activity,normal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/adl-02-cam0.mp4,,,daily_activity,normal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/adl-03-cam0.mp4,,,daily_activity,normal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/fall-04-cam0.mp4,,,staged_fall,abnormal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/fall-05-cam0.mp4,,,staged_fall,abnormal,Dataset clip category,source labeled,validation,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/fall-06-cam0.mp4,,,staged_fall,abnormal,Dataset clip category,source labeled,test,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/fall-07-cam0.mp4,,,staged_fall,abnormal,Dataset clip category,source labeled,test,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/adl-04-cam0.mp4,,,daily_activity,normal,Dataset clip category,source labeled,train,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/adl-05-cam0.mp4,,,daily_activity,normal,Dataset clip category,source labeled,validation,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/adl-06-cam0.mp4,,,daily_activity,normal,Dataset clip category,source labeled,test,Clip-level label
+UR Fall,data/raw/workplace_public/ur_fall/adl-07-cam0.mp4,,,daily_activity,normal,Dataset clip category,source labeled,test,Clip-level label
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (1).avi,1.92,3.2,staged_fall,abnormal,Dataset annotation,source labeled,train,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (1).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (1).avi,0.34,1.62,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,train,Window ends 0.3 seconds before the annotated fall
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (2).avi,7.68,8.76,staged_fall,abnormal,Dataset annotation,source labeled,train,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (2).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (2).avi,6.3,7.38,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,train,Window ends 0.3 seconds before the annotated fall
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (3).avi,8.92,10.44,staged_fall,abnormal,Dataset annotation,source labeled,train,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (3).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (3).avi,7.1,8.62,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,train,Window ends 0.3 seconds before the annotated fall
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (4).avi,4.92,6.2,staged_fall,abnormal,Dataset annotation,source labeled,train,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (4).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_01/video (4).avi,3.34,4.62,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,train,Window ends 0.3 seconds before the annotated fall
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (49).avi,17.08,18.16,staged_fall,abnormal,Dataset annotation,source labeled,validation,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (49).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (49).avi,15.7,16.78,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,validation,Window ends 0.3 seconds before the annotated fall
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (51).avi,3.04,4.68,staged_fall,abnormal,Dataset annotation,source labeled,validation,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (51).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (51).avi,1.1,2.74,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,validation,Window ends 0.3 seconds before the annotated fall
+IMVIA,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (52).avi,,,non_fall_activity,normal,Dataset annotation,source labeled,validation,data/raw/workplace_public/imvia_fall/Coffee_room_02/video (52).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Home_01/video (1).avi,5.76,6.56,staged_fall,abnormal,Dataset annotation,source labeled,test,data/raw/workplace_public/imvia_fall/Home_01/video (1).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Home_01/video (1).avi,4.66,5.46,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,test,Window ends 0.3 seconds before the annotated fall
+IMVIA,data/raw/workplace_public/imvia_fall/Home_01/video (2).avi,4.8,5.48,staged_fall,abnormal,Dataset annotation,source labeled,test,data/raw/workplace_public/imvia_fall/Home_01/video (2).txt
+IMVIA,data/raw/workplace_public/imvia_fall/Home_01/video (2).avi,3.82,4.5,pre_fall_activity,normal for fall detection,Derived from dataset fall start,derived window,test,Window ends 0.3 seconds before the annotated fall
+Office samples,data/raw/workplace_samples/video_sample1/vidssave.com Security camera view of people working at office 480p.mp4,3.0,6.8,walking,provisional normal,LLM visual review of sampled frames,pending human review,exploratory review,Visible aisle crossing.
+Office samples,data/raw/workplace_samples/video_sample1/vidssave.com Security camera view of people working at office 480p.mp4,28.8,31.8,walking,provisional normal,LLM visual review of sampled frames,pending human review,exploratory review,Person moves along the aisle beside desks.
+Office samples,data/raw/workplace_samples/video_sample1/vidssave.com Security camera view of people working at office 480p.mp4,41.6,44.4,bending_or_sitting,unclear,LLM visual review of sampled frames,pending human review,exploratory review,Person lowers near a workstation; desk partially obscures the transition.
+Office samples,data/raw/workplace_samples/video_sample1/vidssave.com Security camera view of people working at office 480p.mp4,44.6,47.8,sitting,provisional normal,LLM visual review of sampled frames,pending human review,exploratory review,Seated-looking posture at the desk; legs obscured.
+Office samples,data/raw/workplace_samples/video_sample1/vidssave.com Security camera view of people working at office 480p.mp4,55.4,57.8,walking,provisional normal,LLM visual review of sampled frames,pending human review,exploratory review,Foreground aisle movement.
+Office samples,data/raw/workplace_samples/video_sample1/vidssave.com 4K Camera Video --  office 144P.mp4,0.0,10.0,seated_office_activity,provisional normal,LLM visual review of sampled frames,pending human review,exploratory review,"Wide 144p view; small subjects, exact postures are hard to verify."

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="office_f0100.jpg" width="854" height="480">
+    <box label="Person" source="manual" occluded="0" xtl="553" ytl="167" xbr="654" ybr="365" z_order="0">
+      <attribute name="activity">Walking</attribute>
+      <attribute name="classification">normal</attribute>
+      <attribute name="review_status">pending_human_review</attribute>
+    </box>
+    <box label="Person" source="manual" occluded="1" xtl="61" ytl="344" xbr="232" ybr="480" z_order="0">
+      <attribute name="activity">Sitting</attribute>
+      <attribute name="classification">normal</attribute>
+      <attribute name="review_status">pending_human_review</attribute>
+    </box>
+  </image>
+  <image id="1" name="office_f0925.jpg" width="854" height="480">
+    <box label="Person" source="manual" occluded="1" xtl="335" ytl="216" xbr="423" ybr="311" z_order="0">
+      <attribute name="activity">Sitting</attribute>
+      <attribute name="classification">normal</attribute>
+      <attribute name="review_status">pending_human_review</attribute>
+    </box>
+    <box label="Person" source="manual" occluded="1" xtl="76" ytl="341" xbr="218" ybr="480" z_order="0">
+      <attribute name="activity">Sitting</attribute>
+      <attribute name="classification">normal</attribute>
+      <attribute name="review_status">pending_human_review</attribute>
+    </box>
+  </image>
+  <image id="2" name="office_f1055.jpg" width="854" height="480">
+    <box label="Person" source="manual" occluded="0" xtl="389" ytl="130" xbr="449" ybr="258" z_order="0">
+      <attribute name="activity">Walking</attribute>
+      <attribute name="classification">normal</attribute>
+      <attribute name="review_status">pending_human_review</attribute>
+    </box>
+    <box label="Person" source="manual" occluded="1" xtl="323" ytl="216" xbr="420" ybr="305" z_order="0">
+      <attribute name="activity">Sitting</attribute>
+      <attribute name="classification">normal</attribute>
+      <attribute name="review_status">pending_human_review</attribute>
+    </box>
+  </image>
+  <image id="3" name="wide_f0150.jpg" width="256" height="144">
+    <box label="Person" source="manual" occluded="1" xtl="202" ytl="91" xbr="221" ybr="144" z_order="0">
+      <attribute name="activity">Standing</attribute>
+      <attribute name="classification">normal</attribute>
+      <attribute name="review_status">pending_human_review</attribute>
+    </box>
+  </image>
+</annotations>

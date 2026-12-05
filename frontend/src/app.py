@@ -10,8 +10,8 @@ from frontend.src.benchmark import render_benchmark
 
 st.set_page_config(
     page_title="Video Anomaly Detection System",
-    page_icon="📹",
-    layout="wide"
+    layout="wide",
+    initial_sidebar_state="collapsed"
 )
 
 api = VideoAPI()
@@ -19,35 +19,27 @@ api = VideoAPI()
 st.markdown(
     """
     <style>
-    .stApp { background: #10191c; color: #e9f3ef; }
-    [data-testid="stSidebar"] { background: #142427; border-right: 1px solid #2c4243; }
+    .stApp { color-scheme: light dark; }
     [data-testid="stHeader"] { background: transparent; }
-    [data-testid="stMainBlockContainer"] { max-width: 1120px; padding-top: 3.5rem; }
-    .review-header {
-        padding: clamp(1.25rem, 4vw, 2.5rem);
-        margin-bottom: 1.25rem;
-        border: 1px solid #365451;
-        border-radius: 1.25rem;
-        background: linear-gradient(118deg, #1b3534, #18262a);
-    }
-    .review-header h1 { margin: 0; padding: 0; color: #f0faf2; letter-spacing: -.04em; }
-    .review-header p { margin: .5rem 0 0; color: #b9ccc7; }
-    [data-testid="stTabs"] [role="tablist"] { gap: 1rem; }
-    [data-testid="stTabs"] [role="tab"] { padding-inline: .35rem; font-weight: 650; }
-    [data-testid="stFileUploaderDropzone"] { border: 1px dashed #507a73; border-radius: .9rem; }
-    [data-testid="stExpander"] details { border-color: #3b5452; border-radius: .75rem; }
-    [data-testid="stBaseButton-primary"] { background: #91debd; color: #102920; border: 0; }
-    [data-testid="stBaseButton-primary"]:hover { background: #afe9d1; color: #102920; }
+    [data-testid="stMainBlockContainer"] { max-width: 1280px; padding-top: 3rem; }
+    .workspace-title { margin: 0 0 1.1rem; padding-bottom: 1rem; border-bottom: 1px solid currentColor; }
+    .workspace-title h1 { margin: 0; padding: 0; color: inherit; letter-spacing: -.045em; font-size: 2rem; }
+    [data-testid="stRadio"] [role="radiogroup"] { gap: 1rem; flex-wrap: wrap; }
+    [data-testid="stFileUploaderDropzone"] { border: 1px dashed #857663; border-radius: .5rem; }
+    [data-testid="stBaseButton-primary"] { background: #8c412c; color: white; border: 0; }
+    [data-testid="stBaseButton-primary"]:hover { background: #703321; color: white; }
     </style>
-    <div class="review-header">
-      <h1>Video Activity Review</h1>
-      <p>Analyze a recording and review flagged moments with timestamps and evidence.</p>
-    </div>
+    <div class="workspace-title"><h1>Video Activity Review</h1></div>
     """,
     unsafe_allow_html=True,
 )
 
-page = st.sidebar.radio("Workspace", ["Video Analysis", "Analysis History", "Model Evaluation", "Advanced Testing"])
+page = st.radio(
+    "Workspace",
+    ["Video Analysis", "Analysis History", "Model Evaluation", "Advanced Testing"],
+    horizontal=True,
+    label_visibility="collapsed",
+)
 
 def submit_video(name, source, model):
     try:
@@ -57,7 +49,7 @@ def submit_video(name, source, model):
     else:
         st.session_state.pop("terminal_video", None)
         st.session_state["active_video"] = video_id
-        st.session_state["analysis_notice"] = f"Analysis requested for {name} ({video_id}). Open Results to follow the analysis."
+        st.session_state["analysis_notice"] = f"Analysis started for {name}. Results appear below."
         st.rerun()
 
 
@@ -213,6 +205,22 @@ def render_result(v_id, *, advanced=False):
             }
             for event in events
         ])
+
+    if saved_analysis and not advanced:
+        st.subheader("What happened in the video")
+        observations = saved_analysis.get("activity_observations", [])
+        if observations:
+            st.caption("AI-assisted review of sampled frames. Times show when the frames were reviewed.")
+            st.table([
+                {
+                    "Seen at": ", ".join(f"{time:g} s" for time in observation["times_sec"]),
+                    "Activity": observation["activity"],
+                    "What happened": observation["description"],
+                }
+                for observation in observations
+            ])
+        else:
+            st.info("Specific actions are unidentified for this recording. The detector reports unusual visual patterns.")
 
     if video["media_available"]:
         st.subheader("Video Playback")

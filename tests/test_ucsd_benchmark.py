@@ -2,7 +2,7 @@
 import os
 import cv2
 import numpy as np
-from backend.src.datasets.ucsd_benchmark import (
+from backend.src.engine.datasets.ucsd_benchmark import (
     convert_image_sequence_to_mp4,
     UCSD_PED2_GROUND_TRUTH_FRAMES
 )

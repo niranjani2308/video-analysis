@@ -1,7 +1,7 @@
 """Unit tests for models and checkpointing."""
 import torch
-from backend.src.models.autoencoder import ConvAutoencoder, save_checkpoint, load_checkpoint
-from backend.src.models.statistical_baseline import StatisticalBaseline
+from backend.src.engine.models.autoencoder import ConvAutoencoder, save_checkpoint, load_checkpoint
+from backend.src.engine.models.statistical_baseline import StatisticalBaseline
 
 
 def test_conv_autoencoder_forward_and_loss():

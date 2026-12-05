@@ -1,0 +1,1339 @@
+{
+  "sample_fps": 5,
+  "event_grouping": "existing EventDetector defaults",
+  "matching": "inclusive one-to-one overlap",
+  "motion_threshold_percentile": 95,
+  "avenue_checkpoint": {
+    "path": "experiments/checkpoints/cuhk_avenue_trained/best_autoencoder.pt",
+    "sha256": "1d698015333ddbe9dd971ced083b5a30c9b9f57bead273ee765b8d248a044f8e"
+  },
+  "scenes": {
+    "ped1": {
+      "split_sha256": "5edd25a833b941b1135c7b97ca59415866fdb2cffca2eec56da3012093bb7d64",
+      "normal_validation_clips": 7,
+      "test_clips": 36,
+      "labeled_events": 40,
+      "motion_threshold": 0.018213321175426244,
+      "variants": {
+        "frame_difference": {
+          "matched": 10,
+          "false_alerts": 5,
+          "outside_label": 2,
+          "extra_overlaps": 3,
+          "normal_samples_in_alerts": 10
+        },
+        "confirm_2": {
+          "matched": 10,
+          "false_alerts": 3,
+          "outside_label": 1,
+          "extra_overlaps": 2,
+          "normal_samples_in_alerts": 4
+        },
+        "confirm_3": {
+          "matched": 8,
+          "false_alerts": 2,
+          "outside_label": 0,
+          "extra_overlaps": 2,
+          "normal_samples_in_alerts": 2
+        }
+      },
+      "by_clip": {
+        "ucsd_ped1_test001.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test002.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test003.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test004.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test005.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 4
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 2
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 2
+          }
+        },
+        "ucsd_ped1_test006.mp4": {
+          "frame_difference": {
+            "matched": 2,
+            "false_alerts": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 2,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 2,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test007.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test008.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test009.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test010.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test011.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 4
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test012.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 2
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 2
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test013.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test014.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test015.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test016.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test017.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test018.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test019.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test020.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test021.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test022.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test023.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test024.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test025.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test026.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test027.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test028.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test029.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test030.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test031.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test032.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test033.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test034.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test035.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_ped1_test036.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        }
+      }
+    },
+    "ped2": {
+      "split_sha256": "5edd25a833b941b1135c7b97ca59415866fdb2cffca2eec56da3012093bb7d64",
+      "normal_validation_clips": 3,
+      "test_clips": 12,
+      "labeled_events": 12,
+      "motion_threshold": 0.00960808219388127,
+      "variants": {
+        "frame_difference": {
+          "matched": 7,
+          "false_alerts": 7,
+          "outside_label": 4,
+          "extra_overlaps": 3,
+          "normal_samples_in_alerts": 20
+        },
+        "confirm_2": {
+          "matched": 7,
+          "false_alerts": 7,
+          "outside_label": 3,
+          "extra_overlaps": 4,
+          "normal_samples_in_alerts": 7
+        },
+        "confirm_3": {
+          "matched": 6,
+          "false_alerts": 3,
+          "outside_label": 1,
+          "extra_overlaps": 2,
+          "normal_samples_in_alerts": 3
+        }
+      },
+      "by_clip": {
+        "ucsd_test001.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 1,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 6
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 1,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 2
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test002.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test003.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 0,
+            "extra_overlaps": 2,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test004.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test005.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 5
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 3
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 3
+          }
+        },
+        "ucsd_test006.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test007.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test008.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test009.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test010.mp4": {
+          "frame_difference": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test011.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "ucsd_test012.mp4": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 2,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 9
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 1,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 2
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 1,
+            "outside_label": 0,
+            "extra_overlaps": 1,
+            "normal_samples_in_alerts": 0
+          }
+        }
+      }
+    },
+    "avenue": {
+      "split_sha256": "b497151a5ae2fe51ab9baf526c2dc5ebed579754eb002e1095d7912638b5cab7",
+      "normal_validation_clips": 1,
+      "test_clips": 4,
+      "labeled_events": 5,
+      "motion_threshold": 0.017690332606434822,
+      "variants": {
+        "frame_difference": {
+          "matched": 4,
+          "false_alerts": 2,
+          "outside_label": 2,
+          "extra_overlaps": 0,
+          "normal_samples_in_alerts": 30
+        },
+        "confirm_2": {
+          "matched": 4,
+          "false_alerts": 1,
+          "outside_label": 1,
+          "extra_overlaps": 0,
+          "normal_samples_in_alerts": 26
+        },
+        "confirm_3": {
+          "matched": 4,
+          "false_alerts": 0,
+          "outside_label": 0,
+          "extra_overlaps": 0,
+          "normal_samples_in_alerts": 24
+        },
+        "avenue_autoencoder": {
+          "matched": 3,
+          "false_alerts": 0,
+          "outside_label": 0,
+          "extra_overlaps": 0,
+          "normal_samples_in_alerts": 25
+        }
+      },
+      "by_clip": {
+        "08.avi": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "avenue_autoencoder": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "19.avi": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 21
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 21
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 21
+          },
+          "avenue_autoencoder": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 22
+          }
+        },
+        "20.avi": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 2,
+            "outside_label": 2,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 6
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 1,
+            "outside_label": 1,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 2
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          },
+          "avenue_autoencoder": {
+            "matched": 0,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 0
+          }
+        },
+        "21.avi": {
+          "frame_difference": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 3
+          },
+          "confirm_2": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 3
+          },
+          "confirm_3": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 3
+          },
+          "avenue_autoencoder": {
+            "matched": 1,
+            "false_alerts": 0,
+            "outside_label": 0,
+            "extra_overlaps": 0,
+            "normal_samples_in_alerts": 3
+          }
+        }
+      }
+    }
+  }
+}

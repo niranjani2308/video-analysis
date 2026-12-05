@@ -3,15 +3,15 @@ import os
 import torch
 import pytest
 
-from backend.src.models.conv_lstm import (
+from backend.src.engine.models.conv_lstm import (
     ConvLSTMCell,
     SpatioTemporalAutoencoder,
     save_conv_lstm_checkpoint,
     load_conv_lstm_checkpoint
 )
-from backend.src.datasets.sequence_dataset import VideoSequenceDataset, create_sequence_dataloader
-from backend.src.inference.temporal_scorer import TemporalAnomalyScorer
-from backend.src.preprocessing.frame_extractor import ExtractedFrame
+from backend.src.engine.datasets.sequence_dataset import VideoSequenceDataset, create_sequence_dataloader
+from backend.src.engine.inference.temporal_scorer import TemporalAnomalyScorer
+from backend.src.engine.preprocessing.frame_extractor import ExtractedFrame
 
 
 def test_conv_lstm_cell_forward():

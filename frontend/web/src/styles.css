@@ -1,0 +1,7 @@
+﻿@import "tailwindcss";
+@theme {
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+}
+:root { color: #192928; background: #f7f6f2; font-synthesis: none; }
+button:not(:disabled) { cursor: pointer; }
+input, select { min-width: 0; }

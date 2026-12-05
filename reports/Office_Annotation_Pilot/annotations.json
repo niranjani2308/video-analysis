@@ -1,0 +1,174 @@
+{
+  "schema_version": "0.1",
+  "status": "pending_human_review",
+  "scope": "Sparse reference boxes for annotation review only; no exhaustive labels, verified track IDs, or action intervals.",
+  "coordinate_format": "original frame pixels, xyxy, top-left; xmax/ymax may equal image bounds",
+  "sources": {
+    "office": {
+      "path": "data/raw/workplace_samples/video_sample1/vidssave.com Security camera view of people working at office 480p.mp4",
+      "sha256": "1ebb3f22e90fd95fbfd77899fee06bc0ed11683339eac101048c653687b837f9",
+      "fps": 25,
+      "usage_rights": "Not verified; keep local"
+    },
+    "wide": {
+      "path": "data/raw/workplace_samples/video_sample1/vidssave.com 4K Camera Video --  office 144P.mp4",
+      "sha256": "c4d53455b4ae3e7c76c15851d82f78e19885ce5004ebb0bd28087be7fc20585b",
+      "fps": 25,
+      "usage_rights": "Not verified; keep local"
+    }
+  },
+  "frames": [
+    {
+      "source_id": "office",
+      "frame_index": 100,
+      "time_sec": 4.0,
+      "filename": "office_f0100.jpg",
+      "width": 854,
+      "height": 480,
+      "annotations": [
+        {
+          "annotation_id": "office-100-1",
+          "entity": "Person",
+          "bbox_xyxy": [
+            553,
+            167,
+            654,
+            365
+          ],
+          "activity": "Walking",
+          "classification": "normal",
+          "review_status": "pending_human_review",
+          "occluded_or_truncated": false,
+          "track_id": null,
+          "confidence": null
+        },
+        {
+          "annotation_id": "office-100-2",
+          "entity": "Person",
+          "bbox_xyxy": [
+            61,
+            344,
+            232,
+            480
+          ],
+          "activity": "Sitting",
+          "classification": "normal",
+          "review_status": "pending_human_review",
+          "occluded_or_truncated": true,
+          "track_id": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "source_id": "office",
+      "frame_index": 925,
+      "time_sec": 37.0,
+      "filename": "office_f0925.jpg",
+      "width": 854,
+      "height": 480,
+      "annotations": [
+        {
+          "annotation_id": "office-925-1",
+          "entity": "Person",
+          "bbox_xyxy": [
+            335,
+            216,
+            423,
+            311
+          ],
+          "activity": "Sitting",
+          "classification": "normal",
+          "review_status": "pending_human_review",
+          "occluded_or_truncated": true,
+          "track_id": null,
+          "confidence": null
+        },
+        {
+          "annotation_id": "office-925-2",
+          "entity": "Person",
+          "bbox_xyxy": [
+            76,
+            341,
+            218,
+            480
+          ],
+          "activity": "Sitting",
+          "classification": "normal",
+          "review_status": "pending_human_review",
+          "occluded_or_truncated": true,
+          "track_id": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "source_id": "office",
+      "frame_index": 1055,
+      "time_sec": 42.2,
+      "filename": "office_f1055.jpg",
+      "width": 854,
+      "height": 480,
+      "annotations": [
+        {
+          "annotation_id": "office-1055-1",
+          "entity": "Person",
+          "bbox_xyxy": [
+            389,
+            130,
+            449,
+            258
+          ],
+          "activity": "Walking",
+          "classification": "normal",
+          "review_status": "pending_human_review",
+          "occluded_or_truncated": false,
+          "track_id": null,
+          "confidence": null
+        },
+        {
+          "annotation_id": "office-1055-2",
+          "entity": "Person",
+          "bbox_xyxy": [
+            323,
+            216,
+            420,
+            305
+          ],
+          "activity": "Sitting",
+          "classification": "normal",
+          "review_status": "pending_human_review",
+          "occluded_or_truncated": true,
+          "track_id": null,
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "source_id": "wide",
+      "frame_index": 150,
+      "time_sec": 6.0,
+      "filename": "wide_f0150.jpg",
+      "width": 256,
+      "height": 144,
+      "annotations": [
+        {
+          "annotation_id": "wide-150-1",
+          "entity": "Person",
+          "bbox_xyxy": [
+            202,
+            91,
+            221,
+            144
+          ],
+          "activity": "Standing",
+          "classification": "normal",
+          "review_status": "pending_human_review",
+          "occluded_or_truncated": true,
+          "track_id": null,
+          "confidence": null
+        }
+      ]
+    }
+  ]
+}
